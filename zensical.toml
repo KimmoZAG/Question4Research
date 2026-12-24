@@ -1,0 +1,28 @@
+[project]
+site_name = "Question4Research"
+site_url = "https://kimmozag.github.io/Question4Research/"
+site_description = "记录可验证的科研问题、实验设计与证据"
+repo_url = "https://github.com/KimmoZAG/Question4Research"
+extra_css = ["stylesheets/extra.css"]
+nav = [
+  {"问题索引" = "index.md"},
+  {"推理系统" = [{"Q001 · KV 缓存写入与同步" = "questions/q001-kv-admission.md"}]}
+]
+
+[project.theme]
+language = "zh"
+features = ["navigation.tabs", "navigation.top", "search.highlight"]
+[project.theme.icon]
+logo = "lucide/flask-conical"
+[[project.theme.palette]]
+scheme = "default"
+primary = "custom"
+accent = "teal"
+toggle.icon = "lucide/moon"
+toggle.name = "深色模式"
+[[project.theme.palette]]
+scheme = "slate"
+primary = "custom"
+accent = "teal"
+toggle.icon = "lucide/sun"
+toggle.name = "浅色模式"
